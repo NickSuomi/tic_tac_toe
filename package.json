@@ -17,6 +17,29 @@
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
+  "overrides": {
+    "react-scripts": {
+      "@svgr/webpack": "8.1.0",
+      "bfj": "9.1.5",
+      "css-minimizer-webpack-plugin": "8.0.0",
+      "resolve-url-loader": "5.0.0"
+    },
+    "css-minimizer-webpack-plugin": {
+      "cssnano": "10.2.0"
+    },
+    "svgo": {
+      "css-select": "7.0.0",
+      "css-what": "8.1.0"
+    },
+    "renderkid": {
+      "css-select": "7.0.0",
+      "htmlparser2": "12.0.0"
+    },
+    "domutils": "4.1.2",
+    "sockjs": {
+      "websocket-driver": "0.8.3"
+    }
+  },
   "eslintConfig": {
     "extends": [
       "react-app",
